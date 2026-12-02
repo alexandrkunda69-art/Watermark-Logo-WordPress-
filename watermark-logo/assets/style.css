@@ -1,0 +1,148 @@
+/* === ДВУХКОЛОНОЧНЫЙ LAYOUT === */
+.wl-settings-grid {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+    align-items: flex-start;
+}
+
+.wl-col-settings {
+    flex: 0 0 450px;
+    min-width: 400px;
+}
+
+.wl-col-preview {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+}
+
+/* === ФОРМА НАСТРОЕК === */
+.wl-form .form-table th {
+    width: 140px;
+    padding: 15px 10px 15px 0;
+}
+
+.wl-form .form-table td {
+    padding: 15px 0;
+    vertical-align: middle;
+}
+
+.wl-range-input {
+    width: 200px;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+.wl-range-value {
+    display: inline-block;
+    width: 45px;
+    font-weight: 600;
+    color: #2271b1;
+}
+
+.wl-number-input {
+    width: 80px;
+}
+
+.wl-logo-status {
+    margin-left: 10px;
+    font-size: 12px;
+}
+
+/* === ПРЕДПРОСМОТР === */
+.wl-preview-box {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    width: 450px;
+}
+
+.wl-preview-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.wl-preview-header h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.wl-preview-size {
+    font-size: 12px;
+    color: #646970;
+    background: #f0f0f1;
+    padding: 3px 8px;
+    border-radius: 3px;
+}
+
+.wl-canvas-wrap {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f6f7f7;
+    padding: 15px;
+    border-radius: 4px;
+    border: 1px solid #e0e0e0;
+}
+
+#wl-preview-canvas {
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    display: block;
+}
+
+.wl-placeholder {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #a7aaad;
+}
+
+.wl-ph-icon {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.wl-preview-tip {
+    margin-top: 15px;
+    padding: 10px;
+    background: #f0f6fc;
+    border-left: 3px solid #2271b1;
+    border-radius: 0 3px 3px 0;
+    font-size: 13px;
+    color: #3c434a;
+}
+
+.wl-preview-tip, 
+.wl-preview-tip p {
+    margin: 0;
+}
+
+/* === АДАПТИВНОСТЬ === */
+@media (max-width: 1100px) {
+    .wl-settings-grid {
+        flex-direction: column;
+    }
+    
+    .wl-col-settings,
+    .wl-col-preview {
+        flex: 1;
+        width: 100%;
+        min-width: auto;
+    }
+    
+    .wl-preview-box {
+        width: 100%;
+        max-width: 450px;
+    }
+}
